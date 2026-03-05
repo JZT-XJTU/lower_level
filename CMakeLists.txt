@@ -50,7 +50,6 @@ target_sources(${CMAKE_PROJECT_NAME} PRIVATE
     Tasks/Src/Task_State_Report.c
     Tasks/Src/Task_Upper_Parser.c
     Tasks/Src/Task_Vacuum_gripper.c
-    Driver_Motor/Src/Driver_2325.c
     Driver_Motor/Src/Driver_4340.c
     Driver_Motor/Src/Driver_dji.c
     Driver_Motor/Src/Driver_el05.c
